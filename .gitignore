@@ -1,0 +1,40 @@
+# Gradle
+.gradle/
+gradle-app.setting
+build/
+**/build/
+
+# Local configuration
+local.properties
+.gradle-local/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Kotlin/Java artifacts
+*.class
+*.jar
+*.war
+*.ear
+
+# Android generated files
+captures/
+outputs/
+*.apk
+*.ap_
+
+# Caches & logs
+.DS_Store
+.vs/
+.vscode/
+*.log
+*.hprof
+
+# Misc
+generated/
+.navigation/
+.cxx/
+.externalNativeBuild/
